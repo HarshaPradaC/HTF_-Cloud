@@ -218,8 +218,7 @@ muted:   #64748b
 - scheduler.py ✅ complete
 - main.py ✅ complete  
 - App.jsx ✅ complete
-- NOVA Chat: needs credits at console.anthropic.com → Billing (template fallback works)
-- Model string: claude-sonnet-4-6
+- NOVA Chat: yet to be implemented
 
 ## Disclaimer for demo
 "In production: Go controller handles hot path (<30s SLA), real Kubernetes APIs,
